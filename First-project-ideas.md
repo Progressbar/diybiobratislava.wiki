@@ -1,0 +1,1 @@
+* Plant switch (turn on/off light for example)
