@@ -1,4 +1,4 @@
 * Plant 
- - switch (turn on/off light for example)
- - musical instrument
- - keyboard
+  - switch (turn on/off light for example)
+  - musical instrument
+  - keyboard
