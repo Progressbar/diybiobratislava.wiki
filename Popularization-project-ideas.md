@@ -15,11 +15,15 @@
    - Kit
    - Centrifuge
 
-* Plant experiments
+* Plant experiments w/ electricity
   - Flytrap
   - Mimosa 
   - EKG
-  - Bioluminescent moss paint
+ 
+* Bioluminescent moss paint
+   - Bioluminescent moss
+   - Recipe for the existing moss paint
+   - Mixer
 
 * EKG
    - Sound cards
