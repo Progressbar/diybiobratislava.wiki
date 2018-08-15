@@ -19,6 +19,7 @@
   - Flytrap
   - Mimosa 
   - EKG
+  - Bioluminescent moss paint
 
 * EKG
    - Sound cards
