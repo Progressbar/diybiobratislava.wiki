@@ -25,7 +25,7 @@
    - Recipe for the existing moss paint
    - Mixer
 
-* EKG
+* ECG
    - Sound cards
    - Electrodes
    - Software
