@@ -8,3 +8,5 @@
 * NOR/NAND switch plants
 
 * Plant counter
+
+* Knocking out genes from mimosas (other plants)
