@@ -6,3 +6,5 @@
 * Moss fashion
 
 * NOR/NAND switch plants
+
+* Plant counter
